@@ -388,6 +388,7 @@ main p a, main li a {
   background: var(--on-band);
   transition: width .4s var(--ease);
 }
+.lot [hidden] { display: none; }
 .lot-next {
   font-size: .85rem;
   color: var(--on-band-muted);
@@ -763,8 +764,8 @@ main p a, main li a {
 <h3>Fundador vitalício</h3>
 <p class="plan-figure" aria-label="R$ 129, pagamento único"><span class="currency" aria-hidden="true">R$</span><span aria-hidden="true">129</span><span class="plan-figure-note" aria-hidden="true">pagamento único</span></p>
 <div class="lot">
-<p class="lot-label">Fundador: R$&nbsp;129 · restam <span id="lot-left">100</span> de 100 vagas</p>
-<div class="lot-bar" role="img" aria-label="0 de 100 vagas de Fundador preenchidas"><div class="lot-fill" style="width:0%"></div></div>
+<p class="lot-label">Fundador: R$&nbsp;129 · <span id="lot-neutral">vagas limitadas</span><span id="lot-count" hidden>restam <span id="lot-left"></span> de <span id="lot-total"></span> vagas</span></p>
+<div class="lot-bar" role="img" hidden><div class="lot-fill" style="width:0%"></div></div>
 <p class="lot-next">Quando as 100 vagas acabarem, o Fundador deixa de existir. Depois, só o plano Pro.</p>
 </div>
 <div class="pay-email" id="pay-email">

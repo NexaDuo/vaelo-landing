@@ -1,7 +1,7 @@
 // http, www.vaelo.club and the trailing slash answer with permanent redirects to
 // the canonical URL: search engines read the assets 307 as temporary.
-// /fundadores is served with the real lot count already in the HTML (vaelo#203): without JavaScript the page used to
-// say "restam 100 de 100" whatever the sales. fundadores.js still refreshes it in the browser and fills the names.
+// /fundadores stays neutral until founder-board confirms the lot count (vaelo#203).
+// The worker reveals it in the HTML; fundadores.js refreshes it in the browser and fills the names.
 
 const BOARD_URL = 'https://ysbbyknhnusivprotutt.supabase.co/functions/v1/founder-board';
 const BOARD_TIMEOUT_MS = 1500;
@@ -38,8 +38,11 @@ async function fetchBoard() {
 function withLot(response, lot) {
   const rewriter = new HTMLRewriter()
     .on('#lot-left', { element(el) { el.setInnerContent(String(lot.left)); } })
+    .on('#lot-total', { element(el) { el.setInnerContent(String(lot.total)); } })
+    .on('#lot-count', { element(el) { el.removeAttribute('hidden'); } })
+    .on('#lot-neutral', { element(el) { el.setAttribute('hidden', ''); } })
     .on('.lot-fill', { element(el) { el.setAttribute('style', `width:${lot.percent}%`); } })
-    .on('.lot-bar', { element(el) { el.setAttribute('aria-label', `${lot.sold} de ${lot.total} vagas de Fundador preenchidas`); } });
+    .on('.lot-bar', { element(el) { el.removeAttribute('hidden'); el.setAttribute('aria-label', `${lot.sold} de ${lot.total} vagas de Fundador preenchidas`); } });
   if (lot.soldOut) {
     rewriter.on('#buy-founder', {
       element(el) {
