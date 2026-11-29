@@ -422,6 +422,37 @@ main p a, main li a {
   background: var(--amber-press);
   border-color: var(--amber-press);
 }
+.pay-email {
+  margin: 0 0 1rem;
+  padding: .85rem 1rem;
+  border: var(--rule) solid var(--band-line-strong);
+  border-radius: var(--radius);
+  background: transparent;
+  text-align: left;
+}
+.pay-email-title {
+  margin: 0 0 .3rem;
+  font-size: .95rem;
+  font-weight: 700;
+  color: var(--on-band);
+  line-height: 1.35;
+}
+.pay-email-text {
+  margin: 0;
+  font-size: .875rem;
+  line-height: 1.45;
+  color: var(--on-band-muted);
+  overflow-wrap: anywhere;
+}
+.pay-email a {
+  color: var(--on-band);
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+.pay-email a:focus-visible {
+  outline-width: 2px;
+  outline-offset: 2px;
+}
 .payment-note {
   font-size: .85rem;
   color: var(--on-band-muted);
@@ -724,7 +755,7 @@ main p a, main li a {
 <h2 id="how-title">Antes de pagar</h2>
 <ol class="steps">
 <li><span>Crie sua conta em <a href="https://app.vaelo.club">app.vaelo.club</a>.</span></li>
-<li><span>Pague com <strong>o mesmo e-mail da conta</strong>. É por ele que o plano chega até você.</span></li>
+<li><span>Pague com <strong>um e-mail da sua conta</strong>: o de login ou um secundário que você já verificou no app. É por ele que o plano chega até você.</span></li>
 <li><span>Depois, escolha no app quais grupos liberar.</span></li>
 </ol>
 </div>
@@ -736,7 +767,11 @@ main p a, main li a {
 <div class="lot-bar" role="img" aria-label="0 de 100 vagas de Fundador preenchidas"><div class="lot-fill" style="width:0%"></div></div>
 <p class="lot-next">Quando as 100 vagas acabarem, o Fundador deixa de existir. Depois, só o plano Pro.</p>
 </div>
-<a class="button primary" id="buy-founder" href="https://buy.stripe.com/4gM28sckG62sdEG08Og7e04" rel="noopener">Quero ser Fundador · R$&nbsp;129</a>
+<div class="pay-email" id="pay-email">
+<p class="pay-email-title">Pague com o e-mail da sua conta Vaelo</p>
+<p class="pay-email-text">O de login ou um secundário que você já verificou no app. Ainda não tem conta? Crie em <a href="https://app.vaelo.club">app.vaelo.club</a> antes de pagar.</p>
+</div>
+<a class="button primary" id="buy-founder" href="https://buy.stripe.com/4gM28sckG62sdEG08Og7e04" rel="noopener" aria-describedby="pay-email">Quero ser Fundador · R$&nbsp;129</a>
 <p class="payment-note">Pagamento com cartão ou Pix pelo Stripe.</p>
 </article>
 </section>
