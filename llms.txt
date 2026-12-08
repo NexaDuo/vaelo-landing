@@ -1,6 +1,6 @@
 # Vaelo
 
-> App local-first para dividir despesas em grupo (viagens, casa, amigos) com privacidade, criptografia de ponta a ponta (E2EE) e correção pela inflação oficial (IPCA-15 ou INPC do IBGE).
+> Dividir despesas em grupo (viagens, casa, amigos) com privacidade, criptografia de ponta a ponta (E2EE) e correção pela inflação oficial (IPCA-15 ou INPC do IBGE).
 
 Vaelo é um aplicativo desenvolvido pela NexaDuo, nativo em português do Brasil e com valores em reais (BRL), projetado para divisão justa e segura de despesas compartilhadas sem expor a vida financeira dos usuários a servidores centrais.
 
@@ -28,8 +28,8 @@ Vaelo é um aplicativo desenvolvido pela NexaDuo, nativo em português do Brasil
 ## Plataformas
 
 - **Web / PWA:** Disponível para qualquer navegador em [https://app.vaelo.club](https://app.vaelo.club). No iOS (Safari), basta tocar em Compartilhar > "Adicionar à Tela de Início" para rodar em tela cheia.
-- **Android:** aplicativo nativo em teste fechado, fora da Google Play por enquanto. Use o app web.
-- **iPhone / iOS:** Aplicativo nativo em desenvolvimento.
+- **Android:** Disponível na [Google Play](https://play.google.com/store/apps/details?id=club.vaelo.android) (`club.vaelo.android`).
+- **iPhone / iOS:** Aplicativo nativo em andamento para a App Store. Enquanto isso, use pelo navegador em [https://app.vaelo.club](https://app.vaelo.club).
 
 ## Perguntas Frequentes
 

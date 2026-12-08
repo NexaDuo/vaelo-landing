@@ -10,7 +10,8 @@
 - **Desenvolvedor:** NexaDuo ([https://nexaduo.com](https://nexaduo.com))
 - **Site Oficial:** [https://vaelo.club](https://vaelo.club)
 - **App Web:** [https://app.vaelo.club](https://app.vaelo.club)
-- **App Android:** em teste fechado, fora da loja por enquanto. Use o app web.
+- **App Android (Google Play):** [https://play.google.com/store/apps/details?id=club.vaelo.android](https://play.google.com/store/apps/details?id=club.vaelo.android)
+- **App iPhone / iOS (App Store):** Em andamento. Use pelo navegador em [https://app.vaelo.club](https://app.vaelo.club).
 - **Contato / Suporte:** contato@vaelo.club ([https://vaelo.club/suporte](https://vaelo.club/suporte))
 - **Jurisdição e Moeda:** Brasil, Real Brasileiro (BRL), legislação civil brasileira (Código Civil).
 

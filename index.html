@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://*.clarity.ms https://c.bing.com; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' https://*.clarity.ms; connect-src https://*.clarity.ms https://c.bing.com; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<title>Vaelo: app para dividir despesas em grupo, com privacidade e IPCA</title>
-<meta name="description" content="App para dividir despesas em grupo com dados cifrados nos aparelhos, funcionamento sem internet e correção pela inflação (IPCA-15 ou INPC). No celular ou computador.">
-<meta name="keywords" content="dividir despesas, app dividir contas, alternativa splitwise, despesas grupo viagem, rateio de contas, despesas da casa, correção ipca, inpc ibge, splitwise brasileiro, local first, criptografia ponta a ponta, vaelo">
+<title>Vaelo — Dividir despesas com correção IPCA e privacidade</title>
+<meta name="description" content="Divida despesas em grupo com correção IPCA-15 ou INPC, dados cifrados nos aparelhos e uso sem internet. No Android, computador ou iPhone.">
+<meta name="keywords" content="dividir despesas, dividir despesas com correção ipca, dividir contas, alternativa splitwise, despesas grupo viagem, rateio de contas, despesas da casa, correção ipca, ipca-15, inpc ibge, splitwise brasileiro, local first, criptografia ponta a ponta, vaelo">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://vaelo.club/">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt">
@@ -15,17 +15,17 @@
 <meta property="og:site_name" content="Vaelo">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="https://vaelo.club/">
-<meta property="og:title" content="Vaelo: app para dividir despesas em grupo, com privacidade e IPCA">
-<meta property="og:description" content="App para dividir despesas em grupo (viagem, casa, amigos) com dados cifrados nos aparelhos, funcionamento sem internet e correção pela inflação (IPCA-15 ou INPC). No celular ou computador.">
+<meta property="og:title" content="Vaelo — Dividir despesas com correção IPCA e privacidade">
+<meta property="og:description" content="Divida despesas em grupo (viagem, casa, amigos) com correção IPCA-15 ou INPC, dados cifrados nos aparelhos e uso sem internet. No Android, computador ou iPhone.">
 <meta property="og:image" content="https://vaelo.club/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Vaelo — aplicativo para dividir despesas em grupo com privacidade e IPCA">
+<meta property="og:image:alt" content="Vaelo — dividir despesas em grupo com correção IPCA e privacidade">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Vaelo: app para dividir despesas em grupo, com privacidade e IPCA">
-<meta name="twitter:description" content="App para dividir despesas em grupo (viagem, casa, amigos) com dados cifrados nos aparelhos, funcionamento sem internet e correção pela inflação (IPCA-15 ou INPC). No celular ou computador.">
+<meta name="twitter:title" content="Vaelo — Dividir despesas com correção IPCA e privacidade">
+<meta name="twitter:description" content="Divida despesas em grupo (viagem, casa, amigos) com correção IPCA-15 ou INPC, dados cifrados nos aparelhos e uso sem internet. No Android, computador ou iPhone.">
 <meta name="twitter:image" content="https://vaelo.club/og.png">
-<meta name="twitter:image:alt" content="Vaelo — aplicativo para dividir despesas em grupo com privacidade e IPCA">
+<meta name="twitter:image:alt" content="Vaelo — dividir despesas em grupo com correção IPCA e privacidade">
 <meta name="theme-color" content="#16171a">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.png?v=3" type="image/png">
@@ -222,39 +222,108 @@ h1 {
   border-color: var(--ink);
 }
 
-/* Aviso "em breve nas lojas" no hero */
-.coming-soon {
+/* Botões vitrificados das lojas no hero */
+.store-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin-top: 1.15rem;
+  align-items: stretch;
+}
+.store-btn {
+  position: relative;
   display: inline-flex;
   align-items: center;
-  gap: .6rem;
-  margin-top: 1.25rem;
-  padding: .5rem .95rem .5rem .8rem;
-  border: var(--rule) dashed var(--on-band-muted);
-  border-radius: 999px;
+  gap: .7rem;
+  min-height: 48px;
+  padding: .5rem 1.05rem;
+  border-radius: var(--radius);
+  border: var(--rule) solid rgba(255, 255, 255, .28);
+  background: linear-gradient(180deg, rgba(255, 255, 255, .12), rgba(255, 255, 255, .04));
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .2), 0 4px 14px rgba(0, 0, 0, .2);
   color: var(--on-band);
-  font-size: .95rem;
-  line-height: 1.3;
+  font-family: inherit;
+  text-align: left;
+  text-decoration: none;
+  transition: background-color .15s, border-color .15s, transform .15s var(--ease), box-shadow .15s;
 }
-.coming-soon strong { color: var(--amber); font-weight: 700; }
-.coming-soon .dot {
-  position: relative;
+.store-btn-live {
+  cursor: pointer;
+}
+.store-btn-live:hover {
+  background: linear-gradient(180deg, rgba(255, 255, 255, .18), rgba(255, 255, 255, .08));
+  border-color: rgba(255, 255, 255, .58);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3), 0 6px 18px rgba(0, 0, 0, .28);
+  transform: translateY(-1px);
+}
+.store-btn-live:active {
+  transform: scale(.98);
+}
+.store-btn-soon {
+  cursor: default;
+  border-color: rgba(255, 255, 255, .14);
+  background: linear-gradient(180deg, rgba(255, 255, 255, .05), rgba(255, 255, 255, .02));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08);
+  color: rgba(244, 244, 241, .72);
+  animation: store-glass-breathe 2.8s ease-in-out infinite;
+}
+.store-icon {
+  width: 22px;
+  height: 22px;
   flex: none;
-  width: .6rem;
-  height: .6rem;
+}
+.store-btn-soon .store-icon {
+  opacity: .75;
+}
+.store-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+  gap: .12rem;
+}
+.store-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  font-size: .72rem;
+  font-weight: 550;
+  color: rgba(244, 244, 241, .88);
+  letter-spacing: .01em;
+}
+.store-btn-soon .store-eyebrow {
+  color: rgba(244, 244, 241, .76);
+}
+.store-name {
+  font-size: .95rem;
+  font-weight: 650;
+  letter-spacing: 0;
+}
+.store-pulse {
+  position: relative;
+  display: inline-block;
+  flex: none;
+  width: .48rem;
+  height: .48rem;
   border-radius: 50%;
   background: var(--amber);
 }
-.coming-soon .dot::after {
+.store-pulse::after {
   content: "";
   position: absolute;
   inset: 0;
   border-radius: 50%;
   background: var(--amber);
-  animation: coming-soon-ping 1.8s var(--ease) infinite;
+  animation: store-pulse-ring 2s var(--ease) infinite;
 }
-@keyframes coming-soon-ping {
-  0% { transform: scale(1); opacity: .7; }
+@keyframes store-pulse-ring {
+  0% { transform: scale(1); opacity: .75; }
   80%, 100% { transform: scale(2.6); opacity: 0; }
+}
+@keyframes store-glass-breathe {
+  0%, 100% { border-color: rgba(255, 255, 255, .14); }
+  50% { border-color: rgba(245, 165, 36, .22); }
 }
 
 /* Moldura CSS para o print real */
@@ -527,6 +596,16 @@ main {
   .button {
     width: 100%;
   }
+  .store-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: .65rem;
+  }
+  .store-btn {
+    width: 100%;
+    padding: .5rem .8rem;
+    gap: .55rem;
+  }
   .pro-spotlight {
     margin: 2.25rem 0;
   }
@@ -545,6 +624,9 @@ main {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+  .store-btn-soon, .store-pulse, .store-pulse::after {
+    animation: none !important;
   }
 }
 
@@ -626,6 +708,7 @@ main {
       "@id": "https://vaelo.club/#website",
       "url": "https://vaelo.club/",
       "name": "Vaelo",
+      "description": "Divida despesas em grupo com correção IPCA-15 ou INPC, dados cifrados nos aparelhos e uso sem internet.",
       "inLanguage": "pt-BR",
       "publisher": {
         "@id": "https://nexaduo.com/#organization"
@@ -636,8 +719,10 @@ main {
       "@id": "https://vaelo.club/#app",
       "name": "Vaelo",
       "alternateName": ["Vaelo App", "Vaelo Club"],
+      "description": "Divida despesas em grupo com correção IPCA-15 ou INPC, privacidade de ponta a ponta (E2EE) e funcionamento sem internet.",
       "applicationCategory": "FinanceApplication",
       "operatingSystem": "Web, Android, iOS",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=club.vaelo.android",
       "image": "https://vaelo.club/og.png",
       "offers": [
         {
@@ -877,7 +962,7 @@ main {
           "name": "Tem para iPhone?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sim, pelo navegador em app.vaelo.club. No Safari do iPhone, basta tocar em Compartilhar e selecionar “Adicionar à Tela de Início” para usar o Vaelo em tela cheia como um aplicativo. O app nativo para iPhone está em beta fechado."
+            "text": "Sim, pelo navegador em app.vaelo.club. No Safari do iPhone, basta tocar em Compartilhar e selecionar “Adicionar à Tela de Início” para usar o Vaelo em tela cheia como um aplicativo. O app nativo para iPhone está em beta fechado, em andamento para a App Store."
           }
         }
       ]
@@ -906,11 +991,33 @@ main {
     <div class="hero">
       <div class="hero-copy">
         <h1>Despesas em grupo, sem entregar seus dados.</h1>
-        <p class="lead">O app para dividir as contas da viagem, da casa ou do rolê. Os lançamentos ficam nos aparelhos e só viajam cifrados de ponta a ponta; nem nós lemos.</p>
+        <p class="lead">Divida as contas da viagem, da casa ou do rolê com privacidade e correção pelo IPCA. Os lançamentos ficam nos aparelhos e só viajam cifrados de ponta a ponta; nem nós lemos.</p>
         <div class="actions">
           <a class="button primary" href="https://app.vaelo.club/">Usar no navegador</a>
         </div>
-        <p class="coming-soon"><span class="dot" aria-hidden="true"></span><span><strong>Apps de Android e iPhone em teste fechado.</strong> Enquanto isso, use pelo navegador.</span></p>
+        <div class="store-actions" aria-label="Baixar para celular">
+          <a class="store-btn store-btn-live" href="https://play.google.com/store/apps/details?id=club.vaelo.android" target="_blank" rel="noopener noreferrer" aria-label="Baixar Vaelo na Google Play (abre em nova aba)">
+            <svg class="store-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path fill="#4285F4" d="M3.6 2.3A1.7 1.7 0 0 0 3.2 3.5v17c0 .45.14.87.4 1.2l.07.06 9.52-9.52v-.22L3.67 2.24z"/>
+              <path fill="#34A853" d="M16.36 15.17 13.19 12v-.22l3.17-3.17.07.04 3.76 2.14c1.07.61 1.07 1.61 0 2.22l-3.76 2.14z"/>
+              <path fill="#FBBC05" d="M16.43 15.13 13.19 11.89 3.6 21.48c.35.37.93.42 1.6.04z"/>
+              <path fill="#EA4335" d="M16.43 8.65 5.2 2.27c-.67-.38-1.25-.33-1.6.04l9.59 9.58z"/>
+            </svg>
+            <span class="store-text">
+              <span class="store-eyebrow">Disponível na</span>
+              <span class="store-name">Google Play</span>
+            </span>
+          </a>
+          <button type="button" class="store-btn store-btn-soon" disabled aria-disabled="true" aria-label="App Store para iPhone e iPad: em andamento">
+            <svg class="store-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M16.36 12.76c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.34-.14-2.64.8-3.32.8-.7 0-1.75-.78-2.88-.76-1.46.02-2.83.86-3.58 2.18-1.54 2.68-.39 6.62 1.09 8.78.73 1.06 1.59 2.24 2.72 2.2 1.1-.04 1.52-.7 2.85-.7 1.32 0 1.7.7 2.86.68 1.18-.02 1.93-1.07 2.64-2.13.84-1.22 1.18-2.42 1.2-2.48-.03-.01-2.26-.87-2.28-3.53zM14.18 6.32c.6-.73 1.01-1.74.9-2.76-.87.04-1.95.58-2.57 1.3-.55.64-1.04 1.68-.91 2.67.98.08 1.98-.49 2.58-1.21z"/>
+            </svg>
+            <span class="store-text">
+              <span class="store-eyebrow">Em andamento <span class="store-pulse" aria-hidden="true"></span></span>
+              <span class="store-name">App Store</span>
+            </span>
+          </button>
+        </div>
       </div>
       <div class="phone-mockup">
         <div class="phone-frame">
@@ -1025,7 +1132,7 @@ main {
       </details>
       <details class="faq-item">
         <summary class="faq-summary">Tem para iPhone?</summary>
-        <p class="faq-desc">Sim, pelo navegador em app.vaelo.club. No Safari do iPhone, basta tocar em Compartilhar e selecionar “Adicionar à Tela de Início” para usar o Vaelo em tela cheia como um aplicativo. O app nativo para iPhone está em beta fechado.</p>
+        <p class="faq-desc">Sim, pelo navegador em app.vaelo.club. No Safari do iPhone, basta tocar em Compartilhar e selecionar “Adicionar à Tela de Início” para usar o Vaelo em tela cheia como um aplicativo. O app nativo para iPhone está em beta fechado, em andamento para a App Store.</p>
       </details>
     </div>
   </section>
