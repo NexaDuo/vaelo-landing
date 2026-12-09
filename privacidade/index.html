@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://*.clarity.ms https://c.bing.com; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' https://*.clarity.ms; connect-src https://*.clarity.ms https://c.bing.com; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://*.clarity.ms https://c.bing.com https://www.googletagmanager.com https://*.google-analytics.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://*.google.com https://*.google.com.br https://pagead2.googlesyndication.com https://ad.doubleclick.net; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' https://*.clarity.ms https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com https://pagead2.googlesyndication.com; connect-src https://*.clarity.ms https://c.bing.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://*.google.com https://*.google.com.br https://pagead2.googlesyndication.com https://ad.doubleclick.net; frame-src https://www.googletagmanager.com; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Política de privacidade — Vaelo</title>
 <meta name="description" content="Como o Vaelo trata seus dados: lançamentos cifrados de ponta a ponta, guardados nos seus aparelhos.">
@@ -282,6 +282,7 @@ main p a, main li a {
 }
 </script>
 <script src="/clarity.js" async></script>
+<script src="/gtm.js" async></script>
 </head>
 <body>
 <header class="band">
@@ -332,9 +333,10 @@ main p a, main li a {
 <li><strong>Cloudflare Turnstile</strong> — verificação anti-robô na tela de login. Ela pode funcionar sem mostrar nada a você: a Cloudflare analisa sinais do seu navegador, como o endereço IP, para decidir se quem acessa é uma pessoa. Esse tratamento segue o <a href="https://www.cloudflare.com/turnstile-privacy-policy/" target="_blank" rel="noopener">Adendo de Privacidade do Cloudflare Turnstile</a>.</li>
 <li><strong>Stripe</strong> — pagamentos (Pro e Fundador): recebe os dados do checkout e nos devolve o nome, o e-mail e os códigos do pagamento.</li>
 <li><strong>Resend</strong> — envio do código de login, dos códigos de confirmação de e-mails da conta e dos convites por e-mail. A Resend guarda o conteúdo do e-mail por cerca de 30 dias e, nos convites, <strong>registra se o e-mail foi aberto e se o link foi clicado</strong> (rastreio do provedor, que não desligamos).</li>
-<li><strong>Google</strong> — somente se você escolher entrar com o Google.</li>
+<li><strong>Google (login no app)</strong> — somente se você escolher entrar com o Google no aplicativo.</li>
 <li><strong>Cloudflare</strong> — hospedagem do site e do app web (Cloudflare Workers) e entrega das páginas. Os registros de acesso incluem endereço IP.</li>
 <li><strong>Microsoft Clarity</strong> — nas páginas do site (vaelo.club), para medir visitas, cliques e rolagem com cookies; não roda dentro do app nem vê seus dados do app.</li>
+<li><strong>Google Tag Manager</strong> — nas páginas do site (vaelo.club), para gerenciar tags e medição de visitas, podendo carregar ferramentas de medição ou anúncios do Google (como Google Analytics e Google Ads); não roda dentro do app nem vê seus dados do app.</li>
 </ul>
 
 <h2>Membros do grupo</h2>
