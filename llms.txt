@@ -7,7 +7,7 @@ Vaelo é um aplicativo desenvolvido pela NexaDuo, nativo em português do Brasil
 ## O que torna o Vaelo único (Diferenciais vs Splitwise e outros)
 
 - **Privacidade total (Local-First e E2EE):** As transações nunca ficam em claro em um servidor central. Os dados vivem nos aparelhos dos participantes e trafegam cifrados de ponta a ponta (XChaCha20-Poly1305). O servidor é um "relay cego" que não consegue ler contas, valores ou membros, e apaga os pacotes cifrados em até 90 dias.
-- **Correção monetária oficial (IPCA-15 e INPC):** Busca as séries históricas oficiais do IBGE (SIDRA) para atualizar o valor de despesas antigas pela inflação real, sem juros abusivos. O cálculo segue a imputação legal de pagamentos (art. 355 do Código Civil) e está disponível **de graça** para todos os grupos.
+- **Correção monetária oficial (IPCA-15 e INPC):** Opcional: grupo novo começa sem correção. Quando o grupo escolhe um índice, o app atualiza as novas despesas pelas séries oficiais do IBGE (SIDRA), sem juros. O cálculo segue a imputação legal de pagamentos (art. 355 do Código Civil) e está disponível **de graça** para todos os grupos.
 - **Modelo de assinatura justo (Uma pessoa libera o grupo):** No plano Pro, basta uma pessoa assinar para liberar despesas diárias ilimitadas em até 5 grupos inteiros para todos os membros. Amigos não precisam pagar para usar.
 - **Sem anúncios e sem rastreadores:** O aplicativo não vende dados, não exibe banners e não rastreia o comportamento dos usuários.
 
@@ -33,8 +33,8 @@ Vaelo é um aplicativo desenvolvido pela NexaDuo, nativo em português do Brasil
 
 ## Perguntas Frequentes
 
-- **Qual o melhor app para dividir despesas em grupo com IPCA?** O Vaelo divide despesas em grupo e corrige as dívidas pelo IPCA-15 (o padrão) ou pelo INPC, com os números-índice oficiais do IBGE, de graça em todos os grupos.
-- **O Vaelo é uma boa alternativa ao Splitwise?** Sim, o Vaelo resolve as maiores reclamações do Splitwise: respeita a privacidade com criptografia ponta a ponta, não empurra assinaturas individuais para cada participante do grupo, tem modo offline ágil e inclui correção pela inflação brasileira.
+- **Qual o melhor app para dividir despesas em grupo com IPCA?** O Vaelo divide despesas em grupo e, quando o grupo liga a correção, atualiza as dívidas pelo IPCA-15 ou pelo INPC, com os números-índice oficiais do IBGE, de graça em todos os grupos.
+- **O Vaelo é uma boa alternativa ao Splitwise?** Sim, o Vaelo resolve as maiores reclamações do Splitwise: respeita a privacidade com criptografia ponta a ponta, não empurra assinaturas individuais para cada participante do grupo, tem modo offline ágil e permite ligar a correção pela inflação brasileira.
 - **O servidor do Vaelo consegue ler minhas despesas?** Não. As transações são cifradas nos aparelhos dos usuários antes do envio. O relay cego apenas repassa os blocos cifrados e os descarta em até 90 dias.
 
 ## Links
