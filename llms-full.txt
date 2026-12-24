@@ -30,8 +30,9 @@ O Vaelo é uma alternativa brasileira e moderna a aplicativos como Splitwise, Tr
 
 2. **Correção Monetária Oficial pelo IPCA-15 e INPC:**
    - Dívidas de longa duração (como despesas de viagem pagas meses antes, empréstimos amigáveis ou despesas de república) sofrem perda do poder de compra pela inflação.
-   - O Vaelo consulta diretamente as APIs e séries oficiais do IBGE (SIDRA tabela 3065 para o IPCA-15, o índice padrão, e 1736 para o INPC). Grupos antigos que já tinham pagamentos no IPCA mensal (tabela 1737) continuam nele.
-   - Cada grupo ou despesa pode escolher o índice de correção.
+   - O Vaelo consulta diretamente as APIs e séries oficiais do IBGE (SIDRA tabela 3065 para o IPCA-15 e 1736 para o INPC). Grupos antigos que já tinham pagamentos no IPCA mensal (tabela 1737) continuam nele.
+   - A correção é opcional: grupo novo começa sem correção. Cada grupo ou despesa pode escolher o índice, e a troca no grupo vale para as novas despesas.
+   - Exemplo de conta e como ligar: https://vaelo.club/dividir-despesas-com-correcao-ipca-15
    - O cálculo é automático, transparente e sem juros abusivos.
    - Segue a regra de imputação do Código Civil Brasileiro (art. 355: pagamentos parciais amortizam primeiro as dívidas mais antigas).
    - Disponível **gratuitamente** para todos os usuários.
@@ -92,7 +93,7 @@ O Vaelo oferece 4 tipos de rateio de despesas:
 | :--- | :--- | :--- |
 | **Armazenamento de Transações** | Cifrado no aparelho (Local-first, E2EE) | Em claro nos servidores da empresa |
 | **Servidor vê despesas e nomes?** | Não (Relay cego com TTL de 90 dias) | Sim (Acesso completo aos dados) |
-| **Correção pela Inflação (IPCA-15/INPC)** | Nativa, automática e gratuita | Não possui |
+| **Correção pela Inflação (IPCA-15/INPC)** | Gratuita, quando o grupo liga | Não aparece nas listas de recursos do site (24/12/2026) |
 | **Quem precisa pagar a assinatura?** | 1 pessoa libera até 5 grupos inteiros | Cada usuário precisa pagar o seu Pro |
 | **Funcionamento sem Internet** | Totalmente funcional offline | Limitado / frequentemente bloqueado |
 | **Anúncios na tela** | Zero anúncios | Exibe anúncios invasivos |

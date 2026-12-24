@@ -256,10 +256,14 @@ thead th { border-bottom-color: var(--line-strong); font-weight: 700; }
 tbody th { font-weight: 600; }
 .num { text-align: right; padding-right: 0; white-space: nowrap; }
 .note { color: var(--muted); font-size: .92rem; }
-.cta-row { display: flex; flex-wrap: wrap; gap: .6rem 1.25rem; align-items: center; margin: 1.25rem 0 0; }
-.cta { display: inline-flex; align-items: center; min-height: 48px; padding: 0 1.35rem; border-radius: 999px; background: var(--amber); color: var(--on-amber); font-weight: 700; text-decoration: none; }
-.cta:hover { background: var(--amber-press); }
-main .cta-row a.link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+main h1 { margin-bottom: 1rem; }
+main > p { max-width: 70ch; text-wrap: pretty; }
+main > h1 + p { font-size: 1.15rem; line-height: 1.5; }
+.cta-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; max-width: 340px; margin: 1.5rem 0 0; }
+.cta { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: .5rem .95rem; border: var(--rule) solid var(--line-strong); border-radius: var(--radius); font-weight: 650; text-decoration: none; transition: background-color .15s; }
+.cta:hover { background: var(--wash); }
+.cta-primary { grid-column: 1 / -1; background: var(--amber); border-color: var(--amber); color: var(--on-amber); font-weight: 700; }
+.cta-primary:hover { background: var(--amber-press); border-color: var(--amber-press); }
 @media (max-width: 559px) {
   .versus thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .versus tr { display: block; padding: .75rem 0; border-bottom: var(--rule) solid var(--line); }
@@ -317,19 +321,19 @@ main .cta-row a.link { display: inline-flex; align-items: center; min-height: 44
 <main>
 <h1>Existe app para dividir despesas em grupo com correção pelo IPCA-15?</h1>
 <p>Sim, o Vaelo é um aplicativo brasileiro que divide despesas em grupo e, quando o grupo liga a correção, atualiza as dívidas pelo IPCA-15 ou pelo INPC, índices do IBGE. A correção é gratuita, sem juros, e funciona no Android, no iPhone e no navegador.</p>
-<h2>Quanto vira uma dívida de R$ 300</h2>
-<p>Num grupo com a correção pelo IPCA-15 ligada, Ana paga R$ 1.200 pelo aluguel de uma casa em 10 de janeiro de 2026, para dividir por quatro. Bruno fica devendo R$ 300 e só acerta em 24 de dezembro. Ele paga <strong>R$ 314,57</strong>.</p>
+<h2>Quanto vira uma dívida de R$&nbsp;300</h2>
+<p>Num grupo com a correção pelo IPCA-15 ligada, Ana paga R$&nbsp;1.200 pelo aluguel de uma casa em 10 de janeiro de 2026, para dividir por quatro. Bruno fica devendo R$&nbsp;300 e só acerta em 24 de dezembro. Ele paga <strong>R$&nbsp;314,57</strong>.</p>
 <div class="table-wrap">
 <table>
 <thead><tr><th scope="col">Se pagasse em 2026, em</th><th scope="col" class="num">Valor corrigido</th></tr></thead>
 <tbody>
-<tr><th scope="row">31 de janeiro</th><td class="num">R$ 300,43</td></tr>
-<tr><th scope="row">31 de março</th><td class="num">R$ 304,28</td></tr>
-<tr><th scope="row">30 de junho</th><td class="num">R$ 310,16</td></tr>
-<tr><th scope="row">31 de julho</th><td class="num">R$ 310,35</td></tr>
-<tr><th scope="row">31 de agosto</th><td class="num">R$ 309,10</td></tr>
-<tr><th scope="row">30 de setembro</th><td class="num">R$ 311,27</td></tr>
-<tr><th scope="row">24 de dezembro</th><td class="num">R$ 314,57</td></tr>
+<tr><th scope="row">31 de janeiro</th><td class="num">R$&nbsp;300,43</td></tr>
+<tr><th scope="row">31 de março</th><td class="num">R$&nbsp;304,28</td></tr>
+<tr><th scope="row">30 de junho</th><td class="num">R$&nbsp;310,16</td></tr>
+<tr><th scope="row">31 de julho</th><td class="num">R$&nbsp;310,35</td></tr>
+<tr><th scope="row">31 de agosto</th><td class="num">R$&nbsp;309,10</td></tr>
+<tr><th scope="row">30 de setembro</th><td class="num">R$&nbsp;311,27</td></tr>
+<tr><th scope="row">24 de dezembro</th><td class="num">R$&nbsp;314,57</td></tr>
 </tbody>
 </table>
 </div>
@@ -361,9 +365,9 @@ main .cta-row a.link { display: inline-flex; align-items: center; min-height: 44
 <h2>O Vaelo cobra a dívida por mim?</h2>
 <p>Não. Ele registra as despesas e mostra quem deve quanto a quem. O pagamento é feito por fora, por Pix ou em dinheiro, e depois anotado no grupo.</p>
 <div class="cta-row">
-<a class="cta" href="https://app.vaelo.club/">Usar no navegador</a>
-<a class="link" href="https://play.google.com/store/apps/details?id=club.vaelo.android">Google Play</a>
-<a class="link" href="https://apps.apple.com/br/app/vaelo/id6830326774">App Store</a>
+<a class="cta cta-primary" href="https://app.vaelo.club/">Usar no navegador</a>
+<a class="cta" href="https://play.google.com/store/apps/details?id=club.vaelo.android">Google Play</a>
+<a class="cta" href="https://apps.apple.com/br/app/vaelo/id6830326774">App Store</a>
 </div>
 </main>
 <footer class="site-footer">
