@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://*.clarity.ms https://c.bing.com https://www.googletagmanager.com https://*.google-analytics.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://*.google.com https://*.google.com.br https://pagead2.googlesyndication.com https://ad.doubleclick.net https://*.g.doubleclick.net; style-src 'self' 'unsafe-inline'; font-src 'self'; script-src 'self' https://*.clarity.ms https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.google.com https://pagead2.googlesyndication.com; connect-src https://*.clarity.ms https://c.bing.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://*.google.com https://*.google.com.br https://pagead2.googlesyndication.com https://ad.doubleclick.net https://*.g.doubleclick.net; frame-src https://www.googletagmanager.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Alternativa ao Splitwise: Vaelo, Tricount e Settle Up</title>
+<meta name="description" content="Compare Vaelo, Splitwise, Tricount e Settle Up: preço em reais, limite do plano grátis, anúncios, uso sem internet e privacidade. Com fontes e data.">
+<link rel="canonical" href="https://vaelo.club/alternativa-ao-splitwise">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vaelo">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://vaelo.club/alternativa-ao-splitwise">
+<meta property="og:title" content="Alternativa ao Splitwise: Vaelo, Tricount e Settle Up">
+<meta property="og:description" content="Compare Vaelo, Splitwise, Tricount e Settle Up: preço em reais, limite do plano grátis, anúncios, uso sem internet e privacidade. Com fontes e data.">
+<meta property="og:image" content="https://vaelo.club/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vaelo, app para dividir despesas em grupo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Alternativa ao Splitwise: Vaelo, Tricount e Settle Up">
+<meta name="twitter:description" content="Compare Vaelo, Splitwise, Tricount e Settle Up: preço em reais, limite do plano grátis, anúncios, uso sem internet e privacidade. Com fontes e data.">
+<meta name="twitter:image" content="https://vaelo.club/og.png">
+<meta name="twitter:image:alt" content="Vaelo, app para dividir despesas em grupo">
+<meta name="theme-color" content="#16171a">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.png?v=3" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<style>
+@font-face {
+  font-family: "Schibsted Grotesk";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/schibsted-grotesk.woff2") format("woff2");
+}
+
+:root {
+  color-scheme: light;
+  --ground: #f4f4f1;
+  --surface: #fafaf7;
+  --ink: #16171a;
+  --muted: #56585e;
+  --line: #d6d5cf;
+  --line-strong: #16171a;
+  --band: #16171a;
+  --on-band: #f4f4f1;
+  --on-band-muted: #b8b8b2;
+  --amber: #f5a524;
+  --amber-press: #df9214;
+  --on-amber: #16171a;
+  --wash: #ebebe6;
+  --focus: #16171a;
+  --focus-on-band: #f5a524;
+  --radius: 10px;
+  --radius-lg: 18px;
+  --rule: 1px;
+  --ease: cubic-bezier(.16, 1, .3, 1);
+  font-family: "Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--ink);
+  background: var(--ground);
+  font-synthesis: none;
+  line-height: 1.6;
+  -webkit-text-size-adjust: 100%;
+  accent-color: var(--ink);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --ground: #16171a;
+    --surface: #1d1e22;
+    --ink: #ecebe6;
+    --muted: #a7a7a1;
+    --line: #34353b;
+    --line-strong: #ecebe6;
+    --band: #2b2d33;
+    --on-band: #ecebe6;
+    --on-band-muted: #a9a9a3;
+    --wash: #25262b;
+    --focus: #f5a524;
+    --focus-on-band: #f5a524;
+  }
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ground); color: var(--ink); }
+::selection { background: var(--amber); color: var(--on-amber); }
+a { color: inherit; text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.band :focus-visible { outline-color: var(--focus-on-band); }
+
+/* Faixa Basalto curta */
+.band {
+  background: var(--band);
+  color: var(--on-band);
+  position: relative;
+  margin-bottom: 28px;
+  padding-bottom: 8px;
+}
+.band-inner {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: .75rem 16px 1.25rem;
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  font-size: 1.25rem;
+  font-weight: 750;
+  letter-spacing: -.03em;
+  color: var(--on-band);
+  text-decoration: none;
+}
+.brand-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  display: block;
+}
+.wave {
+  position: absolute;
+  left: 0;
+  bottom: -23px;
+  width: 100%;
+  height: 24px;
+  fill: var(--band);
+  display: block;
+  pointer-events: none;
+}
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: .5rem 16px 3rem;
+}
+h1 {
+  font-size: clamp(1.75rem, 5vw, 2.35rem);
+  line-height: 1.2;
+  letter-spacing: -.025em;
+  margin: 0 0 8px;
+  font-weight: 750;
+  color: var(--ink);
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+h2 {
+  font-size: 1.2rem;
+  line-height: 1.3;
+  letter-spacing: -.015em;
+  margin: 2rem 0 .5rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+p, li {
+  color: var(--ink);
+}
+p {
+  margin: .5rem 0 1rem;
+}
+ul {
+  margin: .5rem 0 1.25rem;
+  padding-left: 1.4rem;
+}
+li {
+  margin-bottom: .4rem;
+}
+.muted {
+  color: var(--muted);
+}
+main p a, main li a {
+  font-weight: 600;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Topo e rodape persistentes (vaelo#171): bloco igual em todas as paginas */
+.topbar { width: 100%; display: flex; align-items: center; flex-wrap: wrap; gap: .5rem 1rem; min-height: 48px; }
+.topbar-wrap { max-width: var(--chrome-max); margin: 0 auto; padding: .75rem 16px 1.25rem; }
+.topbar-wrap .topbar { margin: 0; justify-content: flex-start; }
+.topbar .brand { margin-right: auto; min-height: 44px; }
+.site-nav { display: flex; align-items: center; gap: .25rem; }
+.nav-link {
+  display: inline-block; min-width: 44px; line-height: 44px; padding: 0 .65rem; text-align: center;
+  color: var(--on-band-muted); font-size: .95rem; font-weight: 600; text-decoration: none;
+  text-underline-offset: .35em; transition: color .15s;
+}
+.nav-link:hover, .nav-link[aria-current="page"] { color: var(--on-band); }
+.nav-link[aria-current="page"] { text-decoration: underline; text-decoration-color: var(--amber); text-decoration-thickness: 2px; }
+.site-footer a[aria-current="page"] { color: var(--ink); text-decoration: underline; text-decoration-color: var(--amber); text-decoration-thickness: 2px; text-underline-offset: .3em; }
+.nav-cta {
+  display: inline-flex; align-items: center; min-height: 44px; margin-left: .35rem; padding: 0 1rem;
+  border-radius: 999px; border: var(--rule) solid rgba(255, 255, 255, .28);
+  color: var(--on-band); font-size: .95rem; font-weight: 650; text-decoration: none; white-space: nowrap;
+  transition: background-color .15s, border-color .15s;
+}
+.nav-cta:hover { background: rgba(255, 255, 255, .1); border-color: var(--on-band); }
+.topbar .lang-switch { margin-left: 0; }
+.topbar .lang-btn { min-height: 40px; }
+.topbar .lang-btn:focus-visible { outline: 3px solid var(--on-band); outline-offset: 2px; }
+@media (max-width: 479px) {
+  .nav-long { display: none; }
+  .topbar { column-gap: .5rem; }
+  .nav-link { padding: 0 .4rem; }
+  .nav-cta { margin-left: 0; padding: 0 .85rem; }
+  .topbar .lang-switch { order: 9; margin-left: auto; }
+}
+@media (max-width: 339px) { .nav-wide { display: none; } }
+.site-footer {
+  max-width: var(--chrome-max); margin: 0 auto; padding: 0 16px 3rem;
+  color: var(--muted); font-size: .9rem; line-height: 1.6;
+}
+.site-footer-inner {
+  border-top: var(--rule) solid var(--line); padding-top: 2rem;
+  display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 1.5rem 2rem;
+}
+.site-footer a { color: inherit; text-decoration: none; }
+.site-footer a:hover { color: var(--ink); text-decoration: underline; }
+.site-footer .footer-brand { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); font-weight: 750; font-size: 1.05rem; letter-spacing: -.02em; }
+.footer-tagline { margin: 0; max-width: 26ch; }
+.footer-title { margin: 0 0 .35rem; color: var(--ink); font-size: .85rem; font-weight: 700; }
+.footer-list { list-style: none; margin: 0; padding: 0; }
+.footer-list a { display: inline-flex; align-items: center; min-height: 44px; }
+.site-footer li { margin: 0; color: inherit; }
+.site-footer .footer-tagline, .site-footer .footer-meta { color: inherit; }
+.footer-meta { grid-column: 1 / -1; margin: 0; padding-top: 1.25rem; border-top: var(--rule) solid var(--line); }
+.footer-meta a { text-decoration: underline; }
+.social { display: flex; gap: .25rem; list-style: none; margin: .75rem 0 0 -.65rem; padding: 0; }
+.social a { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 8px; }
+.social svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.social a:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.site-footer .social a:hover { text-decoration: none; }
+@media (max-width: 639px) {
+  .site-footer-inner { grid-template-columns: 1fr 1fr; }
+  .footer-about { grid-column: 1 / -1; }
+}
+:root { --chrome-max: 960px; }
+
+/* Páginas de resposta */
+.table-wrap { overflow-x: auto; margin: .75rem 0 .5rem; }
+table { width: 100%; border-collapse: collapse; font-size: .98rem; }
+th, td { padding: .6rem .75rem .6rem 0; text-align: left; vertical-align: top; border-bottom: var(--rule) solid var(--line); }
+thead th { border-bottom-color: var(--line-strong); font-weight: 700; }
+tbody th { font-weight: 600; }
+.num { text-align: right; padding-right: 0; white-space: nowrap; }
+.note { color: var(--muted); font-size: .92rem; }
+main h1 { margin-bottom: 1rem; }
+main > p { max-width: 70ch; text-wrap: pretty; }
+main > h1 + p { font-size: 1.15rem; line-height: 1.5; }
+.cta-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; max-width: 340px; margin: 1.5rem 0 0; }
+.cta { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: .5rem .95rem; border: var(--rule) solid var(--line-strong); border-radius: var(--radius); font-weight: 650; text-decoration: none; transition: background-color .15s; }
+.cta:hover { background: var(--wash); }
+.cta-primary { grid-column: 1 / -1; background: var(--amber); border-color: var(--amber); color: var(--on-amber); font-weight: 700; }
+.cta-primary:hover { background: var(--amber-press); border-color: var(--amber-press); }
+@media (max-width: 559px) {
+  .versus thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .versus tr { display: block; padding: .75rem 0; border-bottom: var(--rule) solid var(--line); }
+  .versus th, .versus td { display: block; border: 0; padding: .1rem 0; }
+  .versus td::before { content: attr(data-app) ": "; font-weight: 600; color: var(--muted); }
+}
+/* Página de comparação: quatro apps */
+main > ul { max-width: 70ch; }
+.four { table-layout: fixed; font-size: .95rem; line-height: 1.45; }
+.four th, .four td { padding-right: 1.1rem; }
+.four thead td { border-bottom-color: var(--line-strong); }
+.src { white-space: nowrap; }
+.src a { display: inline-block; padding: .2rem 0; }
+@media (min-width: 1000px) {
+  .wide { width: 928px; margin-left: -100px; }
+  .four thead td { width: 17%; }
+}
+@media (max-width: 799px) {
+  .four thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .four, .four tbody { display: block; }
+  .four tr { display: block; padding: 1rem 0; border-bottom: var(--rule) solid var(--line); }
+  .four th, .four td { display: block; border: 0; padding: 0; }
+  .four tbody th { margin-bottom: .4rem; font-size: 1.02rem; font-weight: 700; }
+  .four td { display: grid; grid-template-columns: 5.75rem minmax(0, 1fr); gap: .75rem; padding: .2rem 0; }
+  .four td::before { content: attr(data-app); font-weight: 600; color: var(--muted); }
+  .four td[data-app="Vaelo"]::before { color: var(--ink); }
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://vaelo.club/" },
+        { "@type": "ListItem", "position": 2, "name": "Alternativa ao Splitwise", "item": "https://vaelo.club/alternativa-ao-splitwise" }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://vaelo.club/alternativa-ao-splitwise#page",
+      "url": "https://vaelo.club/alternativa-ao-splitwise",
+      "name": "Alternativa ao Splitwise: Vaelo, Tricount e Settle Up",
+      "description": "Compare Vaelo, Splitwise, Tricount e Settle Up: preço em reais, limite do plano grátis, anúncios, uso sem internet e privacidade. Com fontes e data.",
+      "inLanguage": "pt-BR",
+      "dateModified": "2026-12-25",
+      "about": { "@id": "https://vaelo.club/#app" },
+      "publisher": { "@id": "https://nexaduo.com/#organization" }
+    }
+  ]
+}
+</script>
+<script src="/clarity.js" async></script>
+<script src="/gtm.js" async></script>
+</head>
+<body>
+<header class="band">
+  <div class="topbar-wrap">
+    <div class="topbar">
+      <a href="/" class="brand">
+        <img src="/icon-192.png" width="34" height="34" alt="" class="brand-icon">
+        <span>Vaelo</span>
+      </a>
+      <nav class="site-nav" aria-label="Principal">
+        <a href="/pro" class="nav-link" aria-label="Vaelo Pro"><span class="nav-long">Vaelo&nbsp;</span>Pro</a>
+        <a href="/suporte" class="nav-link nav-wide">Suporte</a>
+        <a href="https://app.vaelo.club/" class="nav-cta">Abrir app</a>
+      </nav>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <path d="M0 0h400v6c-22 0-30 16-55 16S310 6 285 6s-35 16-60 16-35-16-60-16-35 16-60 16S70 6 45 6 15 15 0 15Z" />
+  </svg>
+</header>
+<main>
+<h1>Alternativa ao Splitwise: Vaelo, Tricount e Settle Up lado a lado</h1>
+<p>Para dividir em reais, com despesas cifradas de ponta a ponta e correção pela inflação, use o <a href="#vaelo">Vaelo</a>. Para não ter limite de despesas nem pagar nada, o <a href="#tricount">Tricount</a>. Para viagens com várias moedas, o <a href="#settle-up">Settle Up</a> ou o próprio <a href="#splitwise">Splitwise</a>.</p>
+<p>O Vaelo é nosso. Por isso cada dado dos outros apps vem de uma página oficial, com link e data nas <a href="#fontes">fontes</a>.</p>
+<h2 id="comparacao">Comparação dos quatro apps</h2>
+<div class="table-wrap wide">
+<table class="versus four" role="table" aria-labelledby="comparacao">
+<thead role="rowgroup"><tr role="row"><td role="cell"></td><th scope="col" role="columnheader">Vaelo</th><th scope="col" role="columnheader">Splitwise</th><th scope="col" role="columnheader">Tricount</th><th scope="col" role="columnheader">Settle Up</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><th scope="row" role="rowheader">Preço no iPhone, na App Store do Brasil</th><td role="cell" data-app="Vaelo">Grátis. Pro por R$&nbsp;9,90 ao mês, R$&nbsp;69,90 ao ano ou R$&nbsp;199,90 uma vez</td><td role="cell" data-app="Splitwise">Grátis. O Pro aparece com preços de R$&nbsp;9,90 a R$&nbsp;149,90</td><td role="cell" data-app="Tricount">Grátis</td><td role="cell" data-app="Settle Up">Grátis. Premium por R$&nbsp;24,90 ao mês ou R$&nbsp;129,90 ao ano</td></tr>
+<tr role="row"><th scope="row" role="rowheader">Despesas novas no plano grátis</th><td role="cell" data-app="Vaelo">Até 5 por dia em cada grupo</td><td role="cell" data-app="Splitwise">Até 4 por dia</td><td role="cell" data-app="Tricount">Sem limite, segundo o site</td><td role="cell" data-app="Settle Up">Não achamos menção a limite</td></tr>
+<tr role="row"><th scope="row" role="rowheader">Um paga e o grupo usa</th><td role="cell" data-app="Vaelo">Sim, em até 5 grupos por assinatura mensal ou anual</td><td role="cell" data-app="Splitwise">O anual inclui um Trip Pass: Pro para um grupo de viagem por 30 dias</td><td role="cell" data-app="Tricount">Não se aplica: é grátis</td><td role="cell" data-app="Settle Up">Sim, o Group Premium vale para um grupo: de R$&nbsp;39,90 por uma semana a R$&nbsp;999,90 sem prazo</td></tr>
+<tr role="row"><th scope="row" role="rowheader">Anúncios</th><td role="cell" data-app="Vaelo">Não tem</td><td role="cell" data-app="Splitwise">O site oferece o Pro como “sem anúncios”</td><td role="cell" data-app="Tricount">O site diz “sem anúncios”; o Google Play informa “contém anúncios”</td><td role="cell" data-app="Settle Up">Tem; o Premium tira</td></tr>
+<tr role="row"><th scope="row" role="rowheader">Proteção dos dados</th><td role="cell" data-app="Vaelo">Cifrado de ponta a ponta: só as pessoas do grupo leem</td><td role="cell" data-app="Splitwise">Cifrado em trânsito. De ponta a ponta: não achamos menção</td><td role="cell" data-app="Tricount">Cifrado em trânsito. De ponta a ponta: não achamos menção</td><td role="cell" data-app="Settle Up">Cifrado em trânsito. De ponta a ponta: não achamos menção</td></tr>
+<tr role="row"><th scope="row" role="rowheader">Correção pela inflação</th><td role="cell" data-app="Vaelo">IPCA-15 ou INPC, grátis, quando o grupo liga</td><td role="cell" data-app="Splitwise">Não achamos menção</td><td role="cell" data-app="Tricount">Não achamos menção</td><td role="cell" data-app="Settle Up">Não achamos menção</td></tr>
+<tr role="row"><th scope="row" role="rowheader">Moedas</th><td role="cell" data-app="Vaelo">Só reais</td><td role="cell" data-app="Splitwise">Mais de 100; converter é do Pro</td><td role="cell" data-app="Tricount">Várias, com conversão incluída</td><td role="cell" data-app="Settle Up">Várias, com câmbio automático</td></tr>
+<tr role="row"><th scope="row" role="rowheader">Onde funciona</th><td role="cell" data-app="Vaelo">Android, iPhone e navegador</td><td role="cell" data-app="Splitwise">Android, iPhone e navegador</td><td role="cell" data-app="Tricount">Android e iPhone; os termos citam também o site</td><td role="cell" data-app="Settle Up">Android, iPhone, Windows e navegador</td></tr>
+<tr role="row"><th scope="row" role="rowheader">Uso sem internet</th><td role="cell" data-app="Vaelo">Sim</td><td role="cell" data-app="Splitwise">Sim</td><td role="cell" data-app="Tricount">Sim</td><td role="cell" data-app="Settle Up">Sim</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note">No navegador, o Vaelo Pro custa R$&nbsp;7,90 por mês ou R$&nbsp;59,90 por ano.</p>
+<p class="note">Consulta feita em 25/12/2026. “Não achamos menção” quer dizer que o assunto não aparece nas páginas oficiais que lemos; não prova que o recurso não existe. A cifra em trânsito é o que cada empresa declara no Google Play.</p>
+<h2 id="splitwise">Quando o Splitwise é a melhor escolha</h2>
+<p>Se o seu grupo já usa o Splitwise e quase nunca passa de 4 despesas por dia, não há motivo para trocar. Ele também trabalha com mais de 100 moedas e, no Pro, lê o recibo por foto e separa os itens da conta. O Vaelo só trabalha com reais e não lê recibos.</p>
+<h2 id="tricount">Quando o Tricount é a melhor escolha</h2>
+<p>Numa viagem com muitas despesas por dia, o Tricount anuncia uso grátis e sem limite. Dá para experimentar sem se cadastrar, e a conversão de moedas está incluída. No Vaelo é preciso entrar com uma conta, e o plano grátis aceita até 5 despesas novas por dia em cada grupo.</p>
+<h2 id="settle-up">Quando o Settle Up é a melhor escolha</h2>
+<p>Se alguém do grupo quer um app para Windows, ou se a viagem passa por vários países, o Settle Up atende melhor. Ele busca o câmbio do dia e deixa você mudar a taxa. O Group Premium também serve a quem não quer assinatura: é um pagamento por um grupo, para todos que estão nele.</p>
+<h2 id="vaelo">Quando o Vaelo é a melhor escolha</h2>
+<ul>
+<li><strong>Privacidade.</strong> As despesas ficam nos aparelhos do grupo e viajam cifradas de ponta a ponta. O servidor repassa os dados sem conseguir ler.</li>
+<li><strong>Dívida que demora.</strong> O grupo pode ligar a correção pelo IPCA-15 ou pelo INPC, sem juros e de graça. <a href="/dividir-despesas-com-correcao-ipca-15">Veja um exemplo de conta</a>.</li>
+<li><strong>Uma assinatura para todos.</strong> Uma pessoa assina o Pro e libera até 5 grupos, sem limite de despesas para quem participa.</li>
+</ul>
+<h2>O que pesa contra o Vaelo</h2>
+<p>O Vaelo é novo nas lojas e ainda tem poucas avaliações. Ele só trabalha com reais e não importa grupos do Splitwise; o Tricount e o Settle Up importam.</p>
+<p>Como o servidor não lê suas despesas, ele também não consegue devolvê-las. Se você perder o celular, precisa de outro aparelho seu ou de alguém do grupo com o app em uso para recuperar o histórico.</p>
+<h2>O Vaelo faz o Pix?</h2>
+<p>Não. O Vaelo mostra quem deve quanto a quem. Vocês pagam por fora, por Pix ou em dinheiro, e anotam o pagamento no grupo. Nas páginas dos outros três apps, também não achamos integração com o Pix.</p>
+<div class="cta-row">
+<a class="cta cta-primary" href="https://app.vaelo.club/">Usar no navegador</a>
+<a class="cta" href="https://play.google.com/store/apps/details?id=club.vaelo.android">Google Play</a>
+<a class="cta" href="https://apps.apple.com/br/app/vaelo/id6830326774">App Store</a>
+</div>
+<h2 id="fontes">Fontes</h2>
+<p>Todas lidas em 25/12/2026. Preços e limites mudam; confira na loja antes de assinar.</p>
+<ul class="sources">
+<li><strong>Splitwise:</strong> <span class="src"><a href="https://www.splitwise.com/">site</a>,</span> <span class="src"><a href="https://www.splitwise.com/pro">página do Pro</a>,</span> <span class="src"><a href="https://kb.splitwise.com/pro/what-is-splitwise-pro">central de ajuda</a>,</span> <span class="src"><a href="https://www.splitwise.com/privacy">privacidade</a>,</span> <span class="src"><a href="https://apps.apple.com/br/app/id458023433">App Store</a></span> e <span class="src"><a href="https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&amp;hl=pt_BR&amp;gl=BR">Google Play</a>.</span></li>
+<li><strong>Tricount:</strong> <span class="src"><a href="https://tricount.com/pt-br">site</a>,</span> <span class="src"><a href="https://tricount.com/features/offline-expense-tracking">uso sem internet</a>,</span> <span class="src"><a href="https://tricount.com/documents/terms-conditions">termos</a>,</span> <span class="src"><a href="https://www.tricount.com/documents/privacy-policy">privacidade</a>,</span> <span class="src"><a href="https://apps.apple.com/br/app/id349866256">App Store</a></span> e <span class="src"><a href="https://play.google.com/store/apps/details?id=com.tribab.tricount.android&amp;hl=pt_BR&amp;gl=BR">Google Play</a>.</span></li>
+<li><strong>Settle Up:</strong> <span class="src"><a href="https://settleup.io/tips">dicas</a>,</span> <span class="src"><a href="https://settleup.io/tos">termos</a>,</span> <span class="src"><a href="https://settleup.io/privacy_policy">privacidade</a>,</span> <span class="src"><a href="https://apps.apple.com/br/app/id737534985">App Store</a></span> e <span class="src"><a href="https://play.google.com/store/apps/details?id=cz.destil.settleup&amp;hl=pt_BR&amp;gl=BR">Google Play</a>.</span></li>
+<li><strong>Vaelo:</strong> <span class="src"><a href="/pro">planos</a>,</span> <span class="src"><a href="/privacidade">privacidade</a>,</span> <span class="src"><a href="https://apps.apple.com/br/app/vaelo/id6830326774">App Store</a></span> e <span class="src"><a href="https://play.google.com/store/apps/details?id=club.vaelo.android&amp;hl=pt_BR&amp;gl=BR">Google Play</a>.</span></li>
+</ul>
+<p class="note">Splitwise, Tricount e Settle Up são marcas de seus donos, sem relação com o Vaelo. Viu algo errado ou desatualizado? Escreva para <a href="mailto:contato@vaelo.club">contato@vaelo.club</a>.</p>
+</main>
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="footer-about">
+      <a href="/" class="footer-brand">Vaelo</a>
+      <p class="footer-tagline">Despesas em grupo, sem entregar seus dados.</p>
+      <ul class="social" aria-label="Redes do Vaelo">
+        <li><a href="https://www.instagram.com/vaelo.club" target="_blank" rel="noopener" aria-label="Vaelo no Instagram (abre em nova aba)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></svg></a></li>
+        <li><a href="https://www.linkedin.com/company/vaelo-club" target="_blank" rel="noopener" aria-label="Vaelo no LinkedIn (abre em nova aba)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M8 10.5V16"/><circle cx="8" cy="7.8" r=".6"/><path d="M12 16v-5.5M12 12.6c0-1.3 1-2.2 2.3-2.2 1.4 0 2.2.9 2.2 2.4V16"/></svg></a></li>
+      </ul>
+    </div>
+    <nav aria-label="Produto">
+      <p class="footer-title">Produto</p>
+      <ul class="footer-list">
+        <li><a href="https://app.vaelo.club/">Abrir o app</a></li>
+        <li><a href="/pro">Vaelo Pro</a></li>
+        <li><a href="/suporte">Suporte</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Legal">
+      <p class="footer-title">Legal</p>
+      <ul class="footer-list">
+        <li><a href="/privacidade">Privacidade</a></li>
+        <li><a href="/termos">Termos de uso</a></li>
+        <li><a href="/excluir-conta">Excluir conta</a></li>
+      </ul>
+    </nav>
+    <p class="footer-meta">Vaelo é um produto <a href="https://nexaduo.com">NexaDuo</a> · Contato: <a href="mailto:contato@vaelo.club">contato@vaelo.club</a></p>
+  </div>
+</footer>
+</body>
+</html>

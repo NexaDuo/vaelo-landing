@@ -42,6 +42,7 @@ Vaelo é um aplicativo desenvolvido pela NexaDuo, nativo em português do Brasil
 - [Página Oficial](https://vaelo.club/)
 - [Planos Pro](https://vaelo.club/pro)
 - [Correção pelo IPCA-15: exemplo de conta e como ligar](https://vaelo.club/dividir-despesas-com-correcao-ipca-15)
+- [Alternativa ao Splitwise: comparação com Tricount e Settle Up, com fontes e data](https://vaelo.club/alternativa-ao-splitwise)
 - [Aplicativo Web](https://app.vaelo.club)
 - [Suporte](https://vaelo.club/suporte)
 - [Política de Privacidade](https://vaelo.club/privacidade)
