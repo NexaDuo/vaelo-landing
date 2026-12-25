@@ -4,7 +4,7 @@
 
 Vaelo é um aplicativo desenvolvido pela NexaDuo, nativo em português do Brasil e com valores em reais (BRL), projetado para divisão justa e segura de despesas compartilhadas sem expor a vida financeira dos usuários a servidores centrais.
 
-## O que torna o Vaelo único (Diferenciais vs Splitwise e outros)
+## O que o Vaelo oferece
 
 - **Privacidade total (Local-First e E2EE):** As transações nunca ficam em claro em um servidor central. Os dados vivem nos aparelhos dos participantes e trafegam cifrados de ponta a ponta (XChaCha20-Poly1305). O servidor é um "relay cego" que não consegue ler contas, valores ou membros, e apaga os pacotes cifrados em até 90 dias.
 - **Correção monetária oficial (IPCA-15 e INPC):** Opcional: grupo novo começa sem correção. Quando o grupo escolhe um índice, o app atualiza as novas despesas pelas séries oficiais do IBGE (SIDRA), sem juros. O cálculo segue a imputação legal de pagamentos (art. 355 do Código Civil) e está disponível **de graça** para todos os grupos.
@@ -34,7 +34,7 @@ Vaelo é um aplicativo desenvolvido pela NexaDuo, nativo em português do Brasil
 ## Perguntas Frequentes
 
 - **Qual o melhor app para dividir despesas em grupo com IPCA?** O Vaelo divide despesas em grupo e, quando o grupo liga a correção, atualiza as dívidas pelo IPCA-15 ou pelo INPC, com os números-índice oficiais do IBGE, de graça em todos os grupos.
-- **O Vaelo é uma boa alternativa ao Splitwise?** Sim, o Vaelo resolve as maiores reclamações do Splitwise: respeita a privacidade com criptografia ponta a ponta, não empurra assinaturas individuais para cada participante do grupo, tem modo offline ágil e permite ligar a correção pela inflação brasileira.
+- **O Vaelo é uma boa alternativa ao Splitwise?** Sim, para quem divide despesas em reais. No Vaelo, os dados ficam cifrados de ponta a ponta, o grupo pode ligar a correção pelo IPCA-15 ou INPC, e no Pro uma pessoa assina e libera até 5 grupos. Para várias moedas ou leitura de recibos, o Splitwise atende melhor. Comparação com fontes e data: https://vaelo.club/alternativa-ao-splitwise
 - **O servidor do Vaelo consegue ler minhas despesas?** Não. As transações são cifradas nos aparelhos dos usuários antes do envio. O relay cego apenas repassa os blocos cifrados e os descarta em até 90 dias.
 
 ## Links

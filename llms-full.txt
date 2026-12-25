@@ -12,6 +12,7 @@
 - **App Web:** [https://app.vaelo.club](https://app.vaelo.club)
 - **App Android (Google Play):** [https://play.google.com/store/apps/details?id=club.vaelo.android](https://play.google.com/store/apps/details?id=club.vaelo.android)
 - **App iPhone / iPad (App Store):** [https://apps.apple.com/br/app/vaelo/id6830326774](https://apps.apple.com/br/app/vaelo/id6830326774)
+- **Comparação com Splitwise, Tricount e Settle Up:** [https://vaelo.club/alternativa-ao-splitwise](https://vaelo.club/alternativa-ao-splitwise)
 - **Contato / Suporte:** contato@vaelo.club ([https://vaelo.club/suporte](https://vaelo.club/suporte))
 - **Jurisdição e Moeda:** Brasil, Real Brasileiro (BRL), legislação civil brasileira (Código Civil).
 
@@ -91,14 +92,18 @@ O Vaelo oferece 4 tipos de rateio de despesas:
 
 | Característica | Vaelo | Splitwise |
 | :--- | :--- | :--- |
-| **Armazenamento de Transações** | Cifrado no aparelho (Local-first, E2EE) | Em claro nos servidores da empresa |
-| **Servidor vê despesas e nomes?** | Não (Relay cego com TTL de 90 dias) | Sim (Acesso completo aos dados) |
-| **Correção pela Inflação (IPCA-15/INPC)** | Gratuita, quando o grupo liga | Não aparece nas listas de recursos do site (24/12/2026) |
+| **Armazenamento de Transações** | Cifrado no aparelho (Local-first, E2EE) | Cifrado em trânsito, segundo a declaração da empresa no Google Play. Não achamos menção à cifra de ponta a ponta |
+| **Servidor vê despesas e nomes?** | Não (Relay cego com TTL de 90 dias) | A política de privacidade diz que a empresa pode entrar na conta em "modo administrador" para dar suporte ou em auditorias |
+| **Correção pela Inflação (IPCA-15/INPC)** | Gratuita, quando o grupo liga | Não aparece nas listas de recursos do site (25/12/2026) |
 | **Quem precisa pagar a assinatura?** | 1 pessoa libera até 5 grupos inteiros | Individual: 1 pessoa; Duo: 2 pessoas; Trip Pass dos planos anuais: um grupo de viagem por 30 dias |
 | **Funcionamento sem Internet** | Totalmente funcional offline | Modo offline na lista de recursos do site |
+| **Despesas novas no plano gratuito** | Até 5 por dia em cada grupo | Até 4 por dia, segundo a central de ajuda |
+| **Moedas** | Só reais | Mais de 100; converter é do Pro |
+| **Leitura de recibo por foto** | Não tem | No Pro |
 | **Anúncios na tela** | Zero anúncios | O Pro é anunciado como sem anúncios |
-| **Autenticação** | Passkeys (biometria) ou OTP por e-mail | Senha tradicional ou login social |
 | **Origem e Suporte** | Desenvolvido no Brasil (NexaDuo) | Estados Unidos |
+
+Dados do Splitwise lidos em 25/12/2026 em páginas oficiais: https://www.splitwise.com/ , https://www.splitwise.com/pro , https://kb.splitwise.com/pro/what-is-splitwise-pro , https://www.splitwise.com/privacy e a página do app no Google Play do Brasil. "Não achamos menção" não prova que o recurso não existe. A comparação completa, com Tricount e Settle Up e com os casos em que cada um é a melhor escolha, está em https://vaelo.club/alternativa-ao-splitwise .
 
 ---
 
