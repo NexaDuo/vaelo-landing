@@ -64,7 +64,7 @@ O Vaelo oferece 4 tipos de rateio de despesas:
 - **Identidade e Chaves de Aparelho:** Cada dispositivo autenticado possui um par de chaves criptográficas locais.
 - **Passkeys com Extensão PRF (WebAuthn):**
   - Permite login sem senhas vulneráveis através de biometria (Face ID, Touch ID, leitor de digitais).
-  - A extensão PRF (Pseudo-Random Function) deriva deterministicamente a chave do cofre local (`user_vault`), permitindo restaurar grupos em novos dispositivos sem expor chaves ao servidor.
+  - A extensão PRF (Pseudo-Random Function) deriva deterministicamente a chave do cofre local (`user_vault`), sem expor chaves ao servidor. Quando a Passkey é compatível e as chaves dos grupos foram guardadas com ela, os grupos voltam em um aparelho novo. As despesas não vêm junto: elas chegam de outro aparelho que já tenha o grupo.
 - **Código de Verificação por E-mail (OTP):** Alternativa universal de autenticação via e-mail sem senhas estáticas.
 - **Convites por Link:**
   - O link de convite (`https://app.vaelo.club/#/join/...`) inclui a chave simétrica do grupo no fragmento da URL (após `#`).
@@ -113,7 +113,7 @@ Dados do Splitwise lidos em 25/12/2026 em páginas oficiais: https://www.splitwi
 Não. O Vaelo é um registrador de despesas e dívidas compartilhadas (IOUs). Ele calcula com precisão matemática quem deve quanto a quem. Os pagamentos reais são feitos diretamente entre as pessoas (via Pix, dinheiro, etc.) e depois registrados como acertos no app.
 
 ### Meus dados podem ser perdidos se eu reinstalar o aplicativo?
-Como o Vaelo prioriza a privacidade e não armazena dados em claro em servidores, os dados locais vivem nos aparelhos do grupo. Se você reinstalar o app em um aparelho limpo, você pode sincronizar novamente conectando-se a outro aparelho seu pelo pareamento ou restaurando o cofre via Passkey. Além disso, os outros membros do grupo continuam tendo a cópia das despesas em seus próprios aparelhos.
+Sim, podem. O Vaelo não guarda dados em claro em servidores: eles vivem nos aparelhos do grupo. Se você reinstalar o app ou trocar de aparelho, a Passkey pode trazer de volta os seus grupos, mas não as despesas. As despesas só voltam quando outro aparelho seu, ou o de alguém do grupo, abre o Vaelo com internet. Se nenhum outro aparelho tiver o grupo, elas não voltam. Antes de reinstalar, conecte outro aparelho seu pelo pareamento.
 
 ### O que acontece se a assinatura Pro for cancelada?
 Os grupos voltam ao limite gratuito de 5 novas despesas por dia. Nenhuma despesa ou histórico anterior é apagado.
