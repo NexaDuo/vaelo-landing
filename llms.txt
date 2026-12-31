@@ -9,7 +9,7 @@ Vaelo é um aplicativo desenvolvido pela NexaDuo, nativo em português do Brasil
 - **Privacidade total (Local-First e E2EE):** As transações nunca ficam em claro em um servidor central. Os dados vivem nos aparelhos dos participantes e trafegam cifrados de ponta a ponta (XChaCha20-Poly1305). O servidor é um "relay cego" que não consegue ler contas, valores ou membros, e apaga os pacotes cifrados em até 90 dias.
 - **Correção monetária oficial (IPCA-15 e INPC):** Opcional: grupo novo começa sem correção. Quando o grupo escolhe um índice, o app atualiza as novas despesas pelas séries oficiais do IBGE (SIDRA), sem juros. O cálculo segue a imputação legal de pagamentos (art. 355 do Código Civil) e está disponível **de graça** para todos os grupos.
 - **Modelo de assinatura justo (Uma pessoa libera o grupo):** No plano Pro, basta uma pessoa assinar para liberar despesas diárias ilimitadas em até 5 grupos inteiros para todos os membros. Amigos não precisam pagar para usar.
-- **Sem anúncios e sem rastreadores:** O aplicativo não vende dados, não exibe banners e não rastreia o comportamento dos usuários.
+- **Sem anúncios e sem rastreadores:** O aplicativo não vende dados, não exibe banners e não usa ferramentas de rastreamento de outras empresas.
 
 ## Recursos e Funcionamento
 
